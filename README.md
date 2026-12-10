@@ -6,6 +6,8 @@ This is an academic e-commerce project developed to demonstrate an online womenâ
 
 The application provides a customer shopping interface and an admin panel for managing products, categories, users, and orders.
 
+## Application Screenshot
+
 ## Project Objectives
 - Provide an online platform to browse and purchase bags.
 - Support customer registration and login.
