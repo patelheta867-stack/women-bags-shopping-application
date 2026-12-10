@@ -8,6 +8,7 @@ The application provides a customer shopping interface and an admin panel for ma
 
 ## Application Screenshot
 
+
 ## Project Objectives
 - Provide an online platform to browse and purchase bags.
 - Support customer registration and login.
